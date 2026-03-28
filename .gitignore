@@ -210,3 +210,19 @@ __marimo__/
 *.csv
 data/
 data/customer_events.csv
+
+# dbt
+dbt_packages/
+logs/
+
+# Secrets / cloud keys
+*.json
+keys/
+secrets/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# macOS / Windows misc
+.DS_Store
+Thumbs.db

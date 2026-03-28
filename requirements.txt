@@ -2,3 +2,6 @@ pandas
 numpy
 faker
 pycountry
+sqlalchemy
+psycopg2-binary
+dbt-postgres
